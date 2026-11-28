@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="../../tests/XyzEvents.UnitTests/XyzEvents.UnitTests.csproj" />
+  <Project Path="XyzEvents.API/XyzEvents.API.csproj" />
+  <Project Path="XyzEvents.Application/XyzEvents.Application.csproj" />
+  <Project Path="XyzEvents.Domain/XyzEvents.Domain.csproj" />
+  <Project Path="XyzEvents.Infrastructure/XyzEvents.Infrastructure.csproj" />
+</Solution>
