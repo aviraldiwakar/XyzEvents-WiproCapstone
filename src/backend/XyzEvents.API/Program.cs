@@ -8,6 +8,9 @@ using XyzEvents.Application.Interfaces;
 using XyzEvents.Domain.Entities;
 using XyzEvents.Infrastructure.Data;
 using XyzEvents.Infrastructure.Services;
+using XyzEvents.Domain.Interfaces;
+using XyzEvents.Infrastructure.Repositories;
+using XyzEvents.Application.Services;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -27,6 +30,8 @@ builder.Services.AddIdentity<ApplicationUser, IdentityRole>(options =>
 
 builder.Services.Configure<JwtSettings>(builder.Configuration.GetSection("Jwt"));
 builder.Services.AddScoped<ITokenService, JwtTokenService>();
+builder.Services.AddScoped<IUnitOfWork, UnitOfWork>();
+builder.Services.AddScoped<IEventService, EventService>();
 
 var jwtKey = builder.Configuration["Jwt:Key"]!;
 
