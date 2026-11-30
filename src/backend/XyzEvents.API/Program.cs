@@ -82,6 +82,7 @@ app.UseAuthentication();
 app.UseAuthorization();
 
 app.MapHealthChecks("/health");
+    
 app.MapControllers();
 
 await DbSeeder.SeedAsync(app.Services);
