@@ -20,10 +20,10 @@ jobs:
           dotnet-version: '11.0.x'
 
       - name: Restore dependencies
-        run: dotnet restore src/backend/XyzEvents.sln
+        run: dotnet restore src/backend/XyzEvents.slnx
 
       - name: Build (Release)
-        run: dotnet build src/backend/XyzEvents.sln --configuration Release --no-restore
+        run: dotnet build src/backend/XyzEvents.slnx --configuration Release --no-restore
 
       - name: Run Unit Tests
-        run: dotnet test src/backend/XyzEvents.sln --configuration Release --no-build --verbosity normal
+        run: dotnet test src/backend/XyzEvents.slnx --configuration Release --no-build --verbosity normal
