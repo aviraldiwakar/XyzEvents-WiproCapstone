@@ -1,0 +1,29 @@
+﻿name: .NET CI Build & Test
+
+on:
+  push:
+    branches: [ "main", "develop" ]
+  pull_request:
+    branches: [ "main", "develop" ]
+
+jobs:
+  backend-build-and-test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Setup .NET 11
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '11.0.x'
+
+      - name: Restore dependencies
+        run: dotnet restore src/backend/XyzEvents.slnx
+
+      - name: Build (Release)
+        run: dotnet build src/backend/XyzEvents.slnx --configuration Release --no-restore
+
+      - name: Run Unit Tests
+        run: dotnet test src/backend/XyzEvents.slnx --configuration Release --no-build --verbosity normal
