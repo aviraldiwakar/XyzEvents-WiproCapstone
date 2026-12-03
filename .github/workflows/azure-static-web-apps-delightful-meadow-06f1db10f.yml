@@ -26,6 +26,8 @@ jobs:
 
       - name: Install and Build React App
         working-directory: src/frontend
+        env:
+          VITE_API_URL: https://xyzevents-api-aviral-h6gxfaabcxffgmh8.centralindia-01.azurewebsites.net/api
         run: |
           npm install
           npm run build
