@@ -1,6 +1,14 @@
 ﻿# XYZ Events Pvt Ltd — Event Management System
 
+
+
 Full-stack Event Management Platform built with **ASP.NET Core Web API (.NET 11)**, **React 19 (Vite + Tailwind CSS)**, **EF Core + PostgreSQL**, **JWT + ASP.NET Identity**, and **GitHub Actions CI**.
+
+## Live Deployment (Azure)
+
+* **Frontend (Azure Static Web Apps):** https://delightful-meadow-06f1db10f.5.azurestaticapps.net
+* **Backend API Swagger (Azure App Service):** https://xyzevents-api-aviral-h6gxfaabcxffgmh8.centralindia-01.azurewebsites.net/swagger
+* **Health Check:** https://xyzevents-api-aviral-h6gxfaabcxffgmh8.centralindia-01.azurewebsites.net/health
 
 ## Features by Role
 
